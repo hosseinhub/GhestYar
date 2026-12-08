@@ -12,10 +12,10 @@
   <link rel="manifest" href="manifest.webmanifest" />
   <link rel="apple-touch-icon" href="assets/icon-192.png" />
   <link rel="icon" type="image/svg+xml" href="assets/icon.svg" />
-  <link rel="stylesheet" href="styles.css?v=11" />
+  <link rel="stylesheet" href="styles.css?v=13" />
 </head>
 <body>
-  <header class="topbar"><div><strong>قسط‌یار</strong><small>مدیریت هوشمند قراردادها و اقساط</small></div><div class="topbar-actions"><button type="button" id="installAppBtn" class="notify-btn install-app-btn" hidden>نصب قسط‌یار</button><button type="button" id="enableNotificationsBtn" class="notify-btn">فعال‌سازی یادآوری سررسید</button><span id="syncStatus">ذخیره‌سازی محلی</span></div></header>
+  <header class="topbar"><div><strong>قسط‌یار</strong><small>مدیریت هوشمند قراردادها و اقساط</small></div><div class="topbar-actions"><button type="button" id="exportDataBtn" class="notify-btn">خروجی پشتیبان</button><button type="button" id="importDataBtn" class="notify-btn">بازیابی پشتیبان</button><input type="file" id="importDataFile" accept=".json,application/json" hidden /><button type="button" id="installAppBtn" class="notify-btn install-app-btn" hidden>نصب قسط‌یار</button><button type="button" id="enableNotificationsBtn" class="notify-btn">فعال‌سازی یادآوری سررسید</button><span id="syncStatus">ذخیره‌سازی محلی</span></div></header>
   <main class="container">
     <section class="hero"><div><p class="eyebrow">داشبورد مدیریت مالی</p><h1>همه سررسیدها، یک‌جا</h1><p>اقساط نزدیک، پرداخت‌های عقب‌افتاده و وضعیت قراردادها را پیگیری کن.</p></div><button id="addPlanBtn" class="primary">＋ قرارداد جدید</button></section>
     <section class="next-due card"><div><p class="eyebrow">نزدیک‌ترین سررسید پرداخت‌نشده</p><h2 id="nextDueTitle">هنوز قراردادی ثبت نشده</h2><p id="nextDueDate">—</p></div><div class="due-mark">⏳</div></section>
@@ -41,6 +41,6 @@
   <dialog id="contractDialog" class="detail-dialog"><div class="detail-sticky"><div class="dialog-head"><div><p class="eyebrow">جزئیات قرارداد</p><h2 id="detailTitle">—</h2></div><button type="button" id="closeContractDialog" class="icon-btn">✕</button></div><button type="button" id="deleteContractBtn" class="danger-btn">حذف این قرارداد و تمام اقساط آن</button></div><div id="contractSummary" class="contract-summary"></div><div id="contractChart" class="chart-area"></div><div id="contractInstallments" class="detail-installments"></div></dialog>
   <dialog id="paymentDialog" class="payment-dialog"><div class="dialog-head"><div><p class="eyebrow">ثبت پرداخت قسط</p><h2 id="paymentTitle">—</h2></div><button type="button" id="closePaymentDialog" class="icon-btn">✕</button></div><div class="payment-balance"><span>مانده قابل پرداخت</span><strong id="paymentRemaining">—</strong></div><div class="payment-choices"><button type="button" id="payFullBtn" class="payment-choice selected"><span class="choice-icon">✓</span><span><strong>پرداخت کل قسط</strong><small>تسویه کامل و بستن قسط</small></span></button><button type="button" id="payPartialBtn" class="payment-choice"><span class="choice-icon">◒</span><span><strong>پرداخت بخشی از قسط</strong><small>مبلغ دلخواهت را تعیین کن</small></span></button></div><section id="partialPaymentSection" class="partial-payment" hidden><label for="partialPaymentRange">مبلغ پرداختی را با حرکت دادن نوار انتخاب کن</label><input id="partialPaymentRange" type="range" min="1" max="1000000" step="1000" value="500000" /><div class="range-limits"><span id="partialMinLabel">۱ تومان</span><span id="partialMaxLabel">—</span></div><label for="partialPaymentAmount">مبلغ دقیق پرداخت (تومان)</label><input id="partialPaymentAmount" type="text" inputmode="numeric" autocomplete="off" value="۵۰۰,۰۰۰" /><small id="partialPaymentWords" class="field-hint"></small></section><button type="button" id="confirmPaymentBtn" class="primary full">ثبت پرداخت کامل</button></dialog>
   <script src="./vendor/jalaali.min.js"></script>
-  <script src="./app.js?v=14"></script>
+  <script src="./app.js?v=16"></script>
 </body>
 </html>
