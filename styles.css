@@ -86,3 +86,12 @@
   .topbar-actions .notify-btn>span[aria-hidden="true"]{font-size:19px;line-height:1}
   .topbar-actions .action-label,.topbar-actions #syncStatus{display:none}
 }
+
+/* Clear notification permission and toggle state. */
+.reminder-toggle{display:inline-flex;align-items:center;gap:7px;transition:background .18s ease,border-color .18s ease,color .18s ease}
+.reminder-bell{width:19px;height:19px;flex:0 0 19px}
+.reminder-toggle.is-reminder-active{background:#e8f7ef;border-color:#8bd2aa;color:#16834f}
+.reminder-toggle.is-reminder-disabled{background:#fff0ef;border-color:#f0aaa5;color:#c03932}
+.reminder-toggle.is-reminder-active:hover{background:#d9f2e4}
+.reminder-toggle.is-reminder-disabled:hover{background:#ffe3e1}
+@media(max-width:600px){.topbar-actions .reminder-toggle .reminder-bell{width:21px;height:21px;flex-basis:21px}.topbar-actions .reminder-toggle.is-reminder-active{box-shadow:0 0 0 2px #d5f0df}.topbar-actions .reminder-toggle.is-reminder-disabled{box-shadow:0 0 0 2px #ffe0dd}}
