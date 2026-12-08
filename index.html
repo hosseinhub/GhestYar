@@ -12,10 +12,10 @@
   <link rel="manifest" href="manifest.webmanifest" />
   <link rel="apple-touch-icon" href="assets/icon-192.png" />
   <link rel="icon" type="image/svg+xml" href="assets/icon.svg" />
-  <link rel="stylesheet" href="styles.css?v=16" />
+  <link rel="stylesheet" href="styles.css?v=17" />
 </head>
 <body>
-  <header class="topbar"><div><strong>قسط‌یار</strong><small>مدیریت هوشمند قراردادها و اقساط</small></div><div class="topbar-actions"><button type="button" id="backupMenuBtn" class="notify-btn backup-menu-btn"><span aria-hidden="true">⇅</span> پشتیبان‌گیری</button><input type="file" id="importDataFile" accept=".json,application/json" hidden /><button type="button" id="installAppBtn" class="notify-btn install-app-btn" hidden>نصب قسط‌یار</button><button type="button" id="enableNotificationsBtn" class="notify-btn">فعال‌سازی یادآوری سررسید</button><span id="syncStatus">ذخیره‌سازی محلی</span></div></header>
+  <header class="topbar"><div><strong>قسط‌یار</strong><small>مدیریت هوشمند قراردادها و اقساط</small></div><div class="topbar-actions"><button type="button" id="backupMenuBtn" class="notify-btn backup-menu-btn" aria-label="پشتیبان‌گیری" title="پشتیبان‌گیری"><span aria-hidden="true">⇅</span><span class="action-label">پشتیبان‌گیری</span></button><input type="file" id="importDataFile" accept=".json,application/json" hidden /><button type="button" id="installAppBtn" class="notify-btn install-app-btn" aria-label="نصب قسط‌یار" title="نصب قسط‌یار" hidden><span aria-hidden="true">＋</span><span class="action-label">نصب قسط‌یار</span></button><button type="button" id="enableNotificationsBtn" class="notify-btn" aria-label="فعال‌سازی یادآوری سررسید" title="فعال‌سازی یادآوری سررسید"><span aria-hidden="true">♧</span><span class="action-label">یادآوری سررسید</span></button><span id="syncStatus">ذخیره‌سازی محلی</span></div></header>
   <main class="container">
     <section class="hero"><div><p class="eyebrow">داشبورد مدیریت مالی</p><h1>همه سررسیدها، یک‌جا</h1><p>اقساط نزدیک، پرداخت‌های عقب‌افتاده و وضعیت قراردادها را پیگیری کن.</p></div><button id="addPlanBtn" class="primary">＋ قرارداد جدید</button></section>
     <section class="next-due card"><div><p class="eyebrow">نزدیک‌ترین سررسید پرداخت‌نشده</p><h2 id="nextDueTitle">هنوز قراردادی ثبت نشده</h2><p id="nextDueDate">—</p></div><div class="due-mark">⏳</div></section>
