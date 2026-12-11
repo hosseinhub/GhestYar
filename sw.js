@@ -1,4 +1,4 @@
-const CACHE='ghestyar-static-v38';
+const CACHE='ghestyar-static-v39';
 const FILES=['./','./index.html','./styles.css','./app.js','./manifest.webmanifest','./vendor/jalaali.min.js','./assets/icon.svg','./assets/icon-192.png','./assets/icon-512.png'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES.map(file=>new Request(file,{cache:'reload'}))))));
 self.addEventListener('message',event=>{if(event.data?.type==='SKIP_WAITING')self.skipWaiting();});

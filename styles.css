@@ -185,3 +185,10 @@ input[type=number]{direction:rtl;text-align:right}
 .update-app-btn:disabled{opacity:.75;cursor:wait}
 @keyframes ghestyar-update-spin{to{transform:rotate(360deg)}}
 @media(max-width:600px){.topbar-actions .update-app-btn{width:38px;height:38px;min-height:38px;display:grid;place-items:center;padding:0;border-radius:11px;font-size:0}.topbar-actions .update-app-btn>span[aria-hidden="true"]{font-size:21px}.topbar-actions .update-app-btn .action-label{display:none}}
+
+/* Render Persian labels as HTML, not SVG text, for correct shaping in mobile PWAs. */
+.freed-donut-visual{position:relative;width:min(100%,250px);margin-inline:auto;line-height:1}
+.freed-donut-visual .freed-donut{display:block;width:100%;height:auto}
+.freed-donut-center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;width:48%;height:48%;margin:auto;text-align:center;direction:rtl;unicode-bidi:isolate;pointer-events:none}
+.freed-donut-center .freed-donut-label{display:block;font-family:inherit;font-size:clamp(8px,2.4vw,10px);line-height:1.6;color:#82938d;white-space:nowrap}
+.freed-donut-center .freed-donut-total{display:block;font-family:inherit;font-size:clamp(10px,3vw,13px);line-height:1.5;font-weight:800;color:#174d43;white-space:nowrap;unicode-bidi:isolate}
