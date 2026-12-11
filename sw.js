@@ -1,5 +1,6 @@
-const CACHE='ghestyar-static-v37';
+const CACHE='ghestyar-static-v38';
 const FILES=['./','./index.html','./styles.css','./app.js','./manifest.webmanifest','./vendor/jalaali.min.js','./assets/icon.svg','./assets/icon-192.png','./assets/icon-512.png'];
-self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES)).then(()=>self.skipWaiting())));
+self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES.map(file=>new Request(file,{cache:'reload'}))))));
+self.addEventListener('message',event=>{if(event.data?.type==='SKIP_WAITING')self.skipWaiting();});
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key.startsWith('ghestyar-static-')&&key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',event=>{if(event.request.method!=='GET')return;const requestUrl=new URL(event.request.url);if(requestUrl.origin!==self.location.origin)return;event.respondWith((async()=>{const cache=await caches.open(CACHE),cacheUrl=new URL(requestUrl.href);cacheUrl.search='';const cached=await cache.match(cacheUrl.href);if(cached)return cached;try{const response=await fetch(event.request);if(response.ok&&response.type==='basic')await cache.put(cacheUrl.href,response.clone());return response;}catch(error){if(event.request.mode==='navigate'){const fallback=await cache.match('./index.html');if(fallback)return fallback;}throw error;}})());});
