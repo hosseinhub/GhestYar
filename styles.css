@@ -95,3 +95,7 @@
 .reminder-toggle.is-reminder-active:hover{background:#d9f2e4}
 .reminder-toggle.is-reminder-disabled:hover{background:#ffe3e1}
 @media(max-width:600px){.topbar-actions .reminder-toggle .reminder-bell{width:21px;height:21px;flex-basis:21px}.topbar-actions .reminder-toggle.is-reminder-active{box-shadow:0 0 0 2px #d5f0df}.topbar-actions .reminder-toggle.is-reminder-disabled{box-shadow:0 0 0 2px #ffe0dd}}
+
+/* Keep input hints visually quieter than entered values. */
+input::placeholder{font-size:12px;font-weight:400;letter-spacing:0;color:#9aa7aa;opacity:1}
+input[type=number]{direction:rtl;text-align:right}
