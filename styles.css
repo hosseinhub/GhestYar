@@ -65,10 +65,10 @@
 .stat-total .stat-icon{background:#edf3ff;color:#4774bd}.stat-pending .stat-icon{background:#fff5e6;color:#c18425}.stat-paid .stat-icon{background:#eaf8f1;color:#16865f}.stat-debt .stat-icon{background:#fff0ee;color:#c45d4e}
 .contracts-heading{align-items:center}.contracts-heading h2{font-size:19px}.add-contract-inline{white-space:nowrap;padding:9px 15px;font-size:12px}
 @media(max-width:760px){.stats .stat-card{padding:13px 12px;gap:9px}.stat-icon{width:37px;height:37px;flex-basis:37px;border-radius:12px}.stat-icon svg{width:20px;height:20px}.stat-card strong{font-size:18px!important}.contracts-heading{flex-direction:row!important;align-items:center!important}}
-.install-app-btn{background:#eaf7f2;border-color:#bfe4d6;font-weight:700}.install-app-btn[hidden]{display:none}.contract-summary{grid-template-columns:repeat(5,minmax(0,1fr))}@media(max-width:760px){.contract-summary{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.contract-summary{grid-template-columns:repeat(5,minmax(0,1fr))}@media(max-width:760px){.contract-summary{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 /* Backup and restore dialog */
-.backup-menu-btn{display:inline-flex;align-items:center;gap:7px;padding:9px 13px;font-size:12px;font-weight:700;background:#eaf7f2;border-color:#c5e6da}.backup-menu-btn span{font-size:17px;line-height:1}
+.backup-menu-btn{display:inline-flex;align-items:center;gap:7px;padding:8px 11px;font-size:11px;font-weight:600;background:#eaf7f2;border-color:#c5e6da}.backup-menu-btn span[aria-hidden="true"]{font-size:15px;line-height:1}.backup-menu-btn .action-label{font-size:11px;font-weight:600;line-height:1.5}
 /* Keep the native file picker out of the navbar; generic input styles must not override hidden. */
 #importDataFile[hidden],[hidden]{display:none!important}
 .backup-dialog{width:min(480px,calc(100% - 28px));padding:25px}.backup-dialog .dialog-head{align-items:flex-start}.backup-dialog .dialog-head h2{margin:0;font-size:19px}.backup-intro{margin:13px 0 18px;color:#71827e;font-size:12px;line-height:2}
@@ -84,7 +84,7 @@
   .topbar-actions{width:auto;display:flex;flex-direction:row;align-items:center;justify-content:flex-end;gap:6px;flex:0 0 auto}
   .topbar-actions .notify-btn{width:38px;height:38px;min-height:38px;display:grid;place-items:center;white-space:nowrap;font-size:0;padding:0;border-radius:11px}
   .topbar-actions .notify-btn>span[aria-hidden="true"]{font-size:19px;line-height:1}
-  .topbar-actions .action-label,.topbar-actions #syncStatus{display:none}
+  .topbar-actions .action-label{display:none}
 }
 
 /* Clear notification permission and toggle state. */
@@ -115,3 +115,11 @@ input[type=number]{direction:rtl;text-align:right}
 #planForm .form-grid .amount-field input{font-size:12px}
 #planForm .contract-date-hint{font-size:10px}
 @media(max-width:520px){#planDialog{padding:18px}#planForm .form-grid{grid-template-columns:1fr;gap:0}}
+
+/* Forecast of recurring installments released as contracts finish. */
+.freed-card{margin-bottom:16px}.freed-card .section-head{margin-bottom:8px}.freed-card .field-hint{margin-top:5px;color:#7a8b89}
+.freed-chart-layout{display:grid;grid-template-columns:minmax(190px,240px) minmax(0,1fr);align-items:center;gap:22px;padding:10px 4px 18px}
+.freed-donut-wrap{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}.freed-donut{width:min(100%,210px);height:auto;overflow:visible;filter:drop-shadow(0 5px 9px #163b3510)}.freed-donut-label{font-family:inherit;font-size:9px;fill:#80918e}.freed-donut-total{font-family:inherit;font-size:12px;font-weight:800;fill:#1e4d45}.freed-donut-unit{font-size:10px;color:#82918e}
+.freed-months{display:grid;gap:9px}.freed-month{display:grid;grid-template-columns:11px minmax(65px,1fr) auto;align-items:center;gap:8px;padding:9px 11px;border:1px solid #e8efed;border-radius:11px;background:#fcfefd}.freed-dot{width:10px;height:10px;border-radius:50%}.freed-month>span:nth-child(2){font-size:12px;color:#4d625e}.freed-month strong{font-size:12px;color:#264d45;white-space:nowrap}.freed-month small{grid-column:2/-1;color:#8a9995;font-size:10px;margin-top:-4px}.freed-contract-details{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}.freed-month-detail{border:1px solid #e7efec;border-radius:12px;padding:11px 13px;background:#fbfdfc}.freed-detail-head,.freed-contract-row{display:flex;justify-content:space-between;align-items:center;gap:10px}.freed-detail-head{padding-bottom:8px;border-bottom:1px solid #edf2f0;color:#287a69;font-size:12px}.freed-contract-row{padding-top:9px;font-size:11px;color:#526660}.freed-contract-row>span{min-width:0}.freed-contract-row small{display:block;color:#8a9995;font-size:10px;margin-top:3px}.freed-contract-row>strong{font-size:11px;white-space:nowrap;color:#315d52}.freed-note{margin:12px 3px 0;color:#899793;font-size:10px;line-height:1.9}
+@media(max-width:600px){.freed-chart-layout{grid-template-columns:1fr;gap:10px}.freed-donut{width:185px}.freed-months{grid-template-columns:1fr 1fr;gap:7px}.freed-month{grid-template-columns:10px minmax(0,1fr);gap:6px;padding:8px}.freed-month strong{grid-column:2;font-size:11px}.freed-month small{grid-column:2}.freed-contract-details{grid-template-columns:1fr}}
+@media(max-width:760px){.hero{flex-direction:row;align-items:center;gap:10px;margin-bottom:16px}.hero .eyebrow{margin-bottom:0}.hero .primary{padding:10px 13px;font-size:12px;white-space:nowrap}}
