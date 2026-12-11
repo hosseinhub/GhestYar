@@ -151,3 +151,15 @@ input[type=number]{direction:rtl;text-align:right}
 .freed-month-detail:hover{transform:translateY(-2px);box-shadow:0 8px 18px #163b3510}
 .freed-detail-head{color:#176f60}
 .freed-contract-row{border-top:1px solid #f0f4f2;margin-top:8px;padding-top:10px}
+
+/* Interactive forecast slices and compact monthly contract cards. */
+.freed-contract-details{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.freed-month-detail{min-width:0;padding:10px 11px}
+.freed-donut [data-freed-slice]{cursor:pointer;transform-box:fill-box;transform-origin:center;transition:filter .18s ease,opacity .18s ease,transform .18s ease;outline:none}
+.freed-donut [data-freed-slice]:hover,.freed-donut [data-freed-slice].is-selected{filter:brightness(1.08) drop-shadow(0 3px 4px #163b3533)}
+.freed-donut:has([data-freed-slice].is-selected) [data-freed-slice]:not(.is-selected){opacity:.42}
+.freed-month-detail.is-focused{border-color:#8bc9b7;background:#f3fbf7;box-shadow:0 5px 16px #176f6012}
+.freed-month-detail[hidden]{display:none!important}
+@media(max-width:900px){.freed-contract-details{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.freed-contract-details{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.freed-month-detail{padding:9px}.freed-contract-row{align-items:flex-start;gap:6px}.freed-contract-row>strong{font-size:10px}}
+@media(max-width:390px){.freed-contract-details{grid-template-columns:1fr}}
