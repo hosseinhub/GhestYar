@@ -109,3 +109,9 @@ input[type=number]{direction:rtl;text-align:right}
 #planForm .schedule-preview{font-size:11px;line-height:1.9;padding:9px 11px}
 #planForm .dialog-head h2{font-size:17px;margin-bottom:12px}
 #planForm .primary.full{font-size:13px;padding:10px 14px}
+.existing-contract-choice{display:flex!important;align-items:center;gap:9px;padding:10px 12px;border:1px solid #dcece6;border-radius:10px;background:#f7fbf9;font-size:11px!important;cursor:pointer}
+#planForm .existing-contract-choice input{display:inline-block!important;width:17px!important;height:17px!important;min-height:17px;margin:0!important;accent-color:#0f9488;flex:0 0 17px}
+#remainingBalanceField[hidden]{display:none!important}
+#planForm .form-grid .amount-field input{font-size:12px}
+#planForm .contract-date-hint{font-size:10px}
+@media(max-width:520px){#planDialog{padding:18px}#planForm .form-grid{grid-template-columns:1fr;gap:0}}

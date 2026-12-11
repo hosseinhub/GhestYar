@@ -1,4 +1,4 @@
-const CACHE='ghestyar-static-v25';
+const CACHE='ghestyar-static-v26';
 const FILES=['./','./index.html','./styles.css','./app.js','./manifest.webmanifest','./vendor/jalaali.min.js','./assets/icon.svg','./assets/icon-192.png','./assets/icon-512.png'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key.startsWith('ghestyar-static-')&&key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim())));
